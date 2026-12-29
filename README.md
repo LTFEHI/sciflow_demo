@@ -18,6 +18,7 @@ RAG框架：LangChain
 5. LLM问答模块：把检索上下文+用户问题交给DeepSeek，返回答案
 
 
+
 ## 环境搭建
 ### 1. 创建虚拟环境
 ```powershell
